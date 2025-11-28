@@ -1,4 +1,4 @@
-## Space Exploration with pre-0.0.2 behaviour
+## [Space Exploration](https://mods.factorio.com/mod/space-exploration?from=search) with pre-0.0.2 behaviour
 
 _Also being explored in [Entity target](Entity-target) to return as a feature._
 
@@ -6,6 +6,6 @@ It has been theorised, with [@ThatTallSteve](https://github.com/thattallsteve), 
 
 The optional alternative would be to trigger a forced [`server_save`](https://lua-api.factorio.com/latest/classes/LuaGameScript.html#server_save) or [`auto_save`](https://lua-api.factorio.com/latest/classes/LuaGameScript.html#auto_save), which would ultimately override most built-in auto save functions. Not a desired outcome, personally.
 
-## Far Reach
+## [Far Reach](https://mods.factorio.com/mod/far-reach)
 
 TBC
