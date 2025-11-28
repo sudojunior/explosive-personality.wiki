@@ -10,5 +10,5 @@ This is where the technical detail ends up, instead of being buried in closed is
 
 _I only have one at the moment_
 
-- <!-- As pointed out by [@S-i-r](https://github.com/S-i-r), -->
-v0.0.2's [control.lua](https://github.com/sudojunior/explosive-personality/blob/v0.0.2/control.lua) is exactly 69 lines... Nice. 👌
+<!-- - As pointed out by [@S-i-r](https://github.com/S-i-r), -->
+- v0.0.2's [control.lua](https://github.com/sudojunior/explosive-personality/blob/v0.0.2/control.lua) is exactly 69 lines... Nice. 👌
