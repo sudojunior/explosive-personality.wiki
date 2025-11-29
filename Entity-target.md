@@ -1,4 +1,4 @@
-_Initially a fault fixed with [the first patch](https://github.com/sudojunior/explosive-personality/releases/tag/v0.0.2) of the mod control code._
+_Initially a fault fixed with [the first patch](https://github.com/sudojunior/explosive-personality/releases/tag/v0.0.2) of the mod control code. Both [Spontaneous Combustion](https://mods.factorio.com/mod/spontaneous-combustion) and [Heart Attack](https://mods.factorio.com/mod/heart-attack) still have this problem, which went unnoticed until this mod was made._
 
 ## Target parameters (position & surface)
 
